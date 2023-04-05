@@ -5,9 +5,7 @@
 * `GEAR_BookPlantsGuide`
 * `GEAR_BookSasquatch`
 * `GEAR_FlyerBingo`
-* `GEAR_FuseA`
 * `GEAR_GoldCross`
-* `GEAR_GoldNuggetA`
 * `GEAR_IDcard`
 * `GEAR_Necklace`
 * `GEAR_RosaryA`
